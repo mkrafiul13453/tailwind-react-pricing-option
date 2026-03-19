@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "name": "Basic",
+    "price": 20,
+    "duration": "Monthly",
+    "description": "Great for beginners starting their fitness journey.",
+    "features": [
+      "Access to gym equipment",
+      "Locker facility",
+      "Free Wi-Fi",
+      "1 fitness assessment",
+      "Access to changing room",
+      "Basic workout guidance",
+      "Open gym access (6am - 10pm)"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard",
+    "price": 40,
+    "duration": "Monthly",
+    "description": "Perfect for regular users who want extra benefits.",
+    "features": [
+      "All Basic features",
+      "Access to group classes",
+      "2 fitness assessments",
+      "Basic diet plan",
+      "Cardio & strength training programs",
+      "Priority equipment access",
+      "Weekend special classes",
+      "Progress tracking support"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium",
+    "price": 70,
+    "duration": "Monthly",
+    "description": "Best for advanced users who want full support.",
+    "features": [
+      "All Standard features",
+      "Personal trainer (2 sessions/week)",
+      "Advanced diet plan",
+      "Access to sauna & steam room",
+      "Priority support",
+      "Custom workout plan",
+      "Body composition analysis",
+      "Injury prevention guidance",
+      "24/7 gym access",
+      "Guest pass (2 per month)"
+    ]
+  }
+]
